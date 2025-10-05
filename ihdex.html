@@ -1,0 +1,76 @@
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>discord.gg/EHZTXduFm2</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('https://i.pinimg.com/originals/51/ae/a3/51aea3393b8234a1e69d8713a0a58bc3.gif') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Courier New', Courier, monospace;
+            color: #ff0000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            flex-direction: column;
+            text-align: center;
+        }
+        .image-container img {
+            width: 750px; 
+            height: auto;
+            border: 2px solid #ff0000; 
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0, 0, 255, 0.7); 
+        }
+        .info {
+            margin-top: 20px;
+            font-size: 1.5em;
+            color: #000000; 
+            text-shadow: 0px 0px 8px #000000, 0px 0px 15px #000000, 0px 0px 25px #000000; 
+            letter-spacing: 4.5px; 
+            white-space: pre-wrap;
+        }
+        .text {
+            margin-top: 20px;
+            font-size: 3em; 
+            color: #000000; 
+            text-shadow: 0px 0px 8px #000000, 0px 0px 15px #fb1111, 0px 0px 25px #ff1111; 
+            letter-spacing: 4.5px; 
+        }
+    </style>
+</head>
+<body>
+    <div class="image-container">
+        <img src="file:///D:/fivem%20trk/06bbccd1-57e2-4f7d-a251-6479b59ec578.jpg" alt="Discord Image">
+    </div>
+    <audio autoplay loop>
+        <source src="aa.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+   </audio>
+     <div class="text">اما توردها مواريد الابطال ولا استرح وخل المراجل لاهلها</div>
+    <div class="info" id="ip-info">
+        <strong>IP: <span id=""></span></strong><br>
+        <span><strong>:</strong> <span id="city"></span></span><br>
+        <span><strong>:</strong> <span id="region"></span></span><br>
+        <span><strong>:</strong> <span id="country"></span></span><br>
+        <span><strong>:</strong> <span id="loc"></span></span><br>
+        <span><strong>:</strong> <span id="org"></span></span><br>
+        <span><strong>:</strong> <span id="timezone"></span></span>
+    </div>
+    <div class="text">GG : TRK ON Top : discord.gg/trks</div>
+
+    <script>
+         fetch('https://ipinfo.io/json')
+        .then(response => response.json())
+        .then(data => {
+            delete data.readme;
+            const infoDiv = document.getElementById('ip-info');
+            infoDiv.textContent = JSON.stringify(data, null, 2);
+        });
+    </script>
+</body>
+</html>
